@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Секаетне запрошення ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card-container">
+        <div id="screen1" class="screen active">
+            <div class="gif-container">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmszd3U3OHN5Z3pxcXNtbXNoZXp3Ymptc3E0M3RuY3F0Zms4N3JvdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cZ7rmKfFYOvYI/giphy.gif" alt="Cute Cat">
+            </div>
+            <h1>Підеш зі мною на побачення? 🌸</h1>
+            <div class="btn-group">
+                <button id="btnYes" class="btn yes-btn">ТАК! ✨</button>
+                <button id="btnNo" class="btn no-btn">Ні 😿</button>
+            </div>
+        </div>
+
+        <div id="screen2" class="screen">
+            <h1>Ого, ти серйозно сказала ТАК? 🥰</h1>
+            <p>Тоді давай узгодимо деталі:</p>
+            
+            <div class="form-group">
+                <label for="datePicker">Коли ти вільна?</label>
+                <input type="date" id="datePicker">
+                <input type="time" id="timePicker">
+            </div>
+
+            <p>Що будемо їсти? 🍕</p>
+            <div class="food-options">
+                <label class="food-item">
+                    <input type="radio" name="food" value="Суші">
+                    <span>🍣 Суші</span>
+                </label>
+                <label class="food-item">
+                    <input type="radio" name="food" value="Піца">
+                    <span>🍕 Піца</span>
+                </label>
+                <label class="food-item">
+                    <input type="radio" name="food" value="Бургери">
+                    <span>🍔 Бургери</span>
+                </label>
+            </div>
+
+            <button id="btnSubmit" class="btn next-btn">Підтвердити дату 📅</button>
+        </div>
+
+        <div id="screen3" class="screen">
+            <div class="gif-container">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmp0cmR4MXV4bW90amw0dnd3b3R6b3R4cmY4Nm95Ymd6bW96ZXFpOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/l41JWZ5th73tuuzqo/giphy.gif" alt="Shrek Dance">
+            </div>
+            <h1 id="finalMessage">Супер! Я вже чекаю на зустріч! 🔥</h1>
+            <p id="summaryText"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
